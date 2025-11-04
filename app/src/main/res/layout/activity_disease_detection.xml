@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- Main scrollable content -->
+    <ScrollView
+        android:id="@+id/scrollViewDisease"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/background"
+        android:fillViewport="true"
+        android:layout_marginBottom="68dp">
+
+        <LinearLayout
+            android:id="@+id/diseaseContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Page Title -->
+            <TextView
+                android:id="@+id/textDiseaseTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Disease Detection"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/blue_title"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="18dp" />
+
+            <!-- Crop Type Selector -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Crop Type"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/green"
+                android:layout_marginBottom="4dp" />
+            <Spinner
+                android:id="@+id/spinnerCropType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/green"
+                android:layout_marginBottom="14dp" />
+
+            <!-- Image Capture/Upload -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/ice_mint_green"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_marginBottom="8dp"
+                android:padding="18dp"
+                android:layout_marginTop="6dp">
+
+                <ImageView
+                    android:id="@+id/imagePlant"
+                    android:layout_width="160dp"
+                    android:layout_height="160dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_add_a_photo"
+                    android:scaleType="centerCrop"
+                    android:background="@drawable/btn_small_border_rounded"
+                    android:layout_marginBottom="8dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/buttonCapture"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Take Photo"
+                        android:backgroundTint="@color/button_background"
+                        android:textColor="@android:color/white"
+                        android:fontFamily="@font/raleway"
+                        android:layout_marginEnd="10dp"/>
+
+                    <Button
+                        android:id="@+id/buttonGallery"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Upload"
+                        android:backgroundTint="@color/button_background"
+                        android:textColor="@android:color/white"
+                        android:fontFamily="@font/raleway"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/buttonRetake"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Retake"
+                    android:backgroundTint="@color/yellow"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/raleway"
+                    android:visibility="gone"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+
+            <!-- Guidelines block -->
+            <TextView
+                android:id="@+id/textGuidelinesTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📋 Photo Guidelines"
+                android:textStyle="bold"
+                android:textColor="@color/dark_orange"
+                android:textSize="15sp"
+                android:fontFamily="@font/raleway"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="5dp" />
+
+            <TextView
+                android:id="@+id/textGuidelines"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="- Focus close on the plant area\n- Good natural light\n- Avoid blurry photos\n- Show visible symptoms"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Additional Info fields -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Additional Information"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/green"
+                android:layout_marginBottom="6dp" />
+
+            <EditText
+                android:id="@+id/editTextPlantAge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Plant Age (in days)"
+                android:inputType="number"
+                android:fontFamily="@font/raleway"
+                android:padding="12dp"
+                android:backgroundTint="@color/blue_hint"
+                android:textColor="@color/black"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Recent Weather"
+                android:textSize="14sp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/green"
+                android:layout_marginBottom="2dp" />
+            <Spinner
+                android:id="@+id/spinnerWeather"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/blue_hint"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Observed Symptoms"
+                android:textSize="14sp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/green"
+                android:layout_marginBottom="2dp" />
+            <Spinner
+                android:id="@+id/spinnerSymptoms"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/blue_hint"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Analyze button -->
+            <Button
+                android:id="@+id/buttonAnalyze"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Analyze"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/raleway"
+                android:backgroundTint="@color/button_background"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="22dp" />
+
+            <!-- AI Disease Detection Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/ice_mint_green"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AI Disease Detection"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/raleway"
+                    android:textColor="@color/blue_title"
+                    android:layout_marginBottom="2dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="- Leaf Blight\n- Bacterial Spot\n- Rust Disease\n- Powdery Mildew\n- Mosaic Virus\n- Anthracnose"
+                    android:fontFamily="@font/raleway"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"/>
+            </LinearLayout>
+            <!-- Early Detection Benefits Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/light_yellow"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="18dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Early Detection Benefits"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/raleway"
+                    android:textColor="@color/dark_orange"
+                    android:layout_marginBottom="4dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="- Prevent spread early\n- Reduce crop loss\n- Targeted treatment\n- Save on pesticides"
+                    android:fontFamily="@font/raleway"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"/>
+            </LinearLayout>
+            <!-- Recent Diagnosis History -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recent Detections"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/blue_title"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:id="@+id/layoutRecentDetections"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" >
+                <TextView
+                    android:id="@+id/textNoDetections"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No disease detections yet"
+                    android:textColor="@color/gray"
+                    android:fontFamily="@font/raleway"
+                    android:layout_marginBottom="2dp"/>
+                <!-- Add or remove this empty View for extra white space below as needed -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="85dp"
+                    android:background="@android:color/white"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation Bar -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:layout_gravity="bottom"
+        android:background="@color/nav_background"
+        app:itemIconTint="@color/nav_item_tint"
+        app:itemTextColor="@color/nav_item_tint"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

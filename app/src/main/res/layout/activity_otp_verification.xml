@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#fff">
+
+    <TextView
+        android:id="@+id/tvOtpMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter Verification Code"
+        android:textSize="18sp"
+        android:textColor="#283618"
+        android:layout_marginBottom="20dp" />
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp">
+
+        <include layout="@layout/otp_box" android:id="@+id/otp1"/>
+        <include layout="@layout/otp_box" android:id="@+id/otp2"/>
+        <include layout="@layout/otp_box" android:id="@+id/otp3"/>
+        <include layout="@layout/otp_box" android:id="@+id/otp4"/>
+        <include layout="@layout/otp_box" android:id="@+id/otp5"/>
+        <include layout="@layout/otp_box" android:id="@+id/otp6"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnVerifyOtp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Verify OTP"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="#606C38"/>
+</LinearLayout>

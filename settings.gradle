@@ -1,0 +1,18 @@
+pluginManagement {
+    repositories {
+        google()     // ✅ Clean — no filtering needed
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "GreenYatra"
+include ':app'

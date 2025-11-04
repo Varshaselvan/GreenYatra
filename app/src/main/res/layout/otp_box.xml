@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EditText xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/otpEditText"
+    android:layout_width="48dp"
+    android:layout_height="56dp"
+    android:gravity="center"
+    android:inputType="number"
+    android:maxLength="1"
+    android:textSize="20sp"
+    android:background="@drawable/otp_box_background"
+    android:padding="0dp"
+    android:imeOptions="actionNext" />

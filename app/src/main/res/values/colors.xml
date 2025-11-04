@@ -1,0 +1,103 @@
+<resources>
+    <color name="background">#FFFFFF</color>
+    <color name="green">#4CAF50</color>
+    <color name="light_red">#FFCDD2</color>
+    <color name="light_yellow">#FFF9C4</color>
+    <color name="light_green">#C8E6C9</color>
+    <color name="light_blue">#BBDEFB</color>
+    <color name="light_orange">#FFE0B2</color>
+    <color name="dark_orange">#F57C00</color>
+    <color name="button_background">#4CAF50</color>
+    <color name="dark_green">#386641</color>
+
+    <color name="priority_high">#D32F2F</color>
+    <color name="priority_medium">#FBC02D</color>
+    <color name="priority_low">#388E3C</color>
+
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="blue">#0466c8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="yellow">#f4d35e</color>
+    <color name="grey">#ced4da</color>
+    <color name="ice_mint_green">#c2f8cb</color>
+    <color name="baby_olive">#cce3de</color>
+
+    <color name="ice_minty_green">#EBFAF4</color>
+    <color name="gray">#A0A0A0</color>
+    <color name="blue_hint">#F1F6FF</color>
+    <color name="blue_title">#19589F</color>
+
+    <color name="task_background">#FAFBFC</color>
+    <color name="task_overview_bg">#EBFAF4</color>
+    <color name="task_empty_bg">#F5F6FA</color>
+    <color name="task_card_bg">#FFFFFF</color>
+    <color name="task_week_bg">#FFFAE5</color>
+    <color name="task_text_blue">#19589F</color>
+    <color name="task_text_orange">#FFA815</color>
+    <color name="task_text_green">#2AAA52</color>
+    <color name="task_priority_urgent">#E53935</color>
+    <color name="task_priority_high">#FF9800</color>
+    <color name="task_priority_medium">#FFD600</color>
+    <color name="task_priority_low">#43A047</color>
+    <color name="cyan">#48cae4</color>
+
+    <color name="task_filter_bg">#F0F3FF</color>
+    <color name="task_text_black">#232323</color>
+    <color name="task_text_gray">#A0A0A0</color>
+    <color name="task_btn_primary">#4CAF50</color>
+    <color name="task_btn_secondary">#FFEB3B</color>
+
+    <color name="button_primary">#4CAF50</color>
+    <color name="button_secondary">#FFEB3B</color>
+
+    <color name="scheme_bg">#FAFBFC</color>
+    <color name="blue_primary">#19589F</color>
+    <color name="gray_dark">#353535</color>
+    <color name="summary_label">#999999</color>
+    <color name="central_chip">#1565C0</color>         <!-- Accent for central chip -->
+    <color name="state_chip">#ECC161</color>           <!-- Accent for state chip -->
+    <color name="central_chip_text">#FFFFFF</color>
+    <color name="state_chip_text">#4B2F04</color>
+    <color name="scheme_hint">#9EAEB9</color>
+    <color name="scheme_card_bg">#FAFAFA</color>
+    <color name="quicklink_bg">#F5F6FA</color>
+    <color name="quicklink_sec">#E0E9F6</color>
+    <color name="grey_orange">#f5cac3</color>
+
+
+    <color name="scheme_benefit_bg">#EDF9F3</color>    <!-- Light pastel green, benefits panel background -->
+    <color name="scheme_apply_bg">#F3F9FF</color>      <!-- Light blue, 'how to apply' panel background -->
+    <color name="scheme_contact_bg">#FAF4FF</color>    <!-- Light violet, contact info panel background -->
+
+    <color name="profile_background">#FAFAFC</color>
+    <color name="profile_header_bg">#37A000</color>
+    <color name="profile_text_primary">#111317</color>
+    <color name="profile_text_secondary">#4C4F51</color>
+    <color name="profile_text_disabled">#9E9E9E</color>
+    <color name="profile_status_completed">#358B14</color>
+    <color name="profile_status_normal">#4184DB</color>
+    <color name="profile_status_online">#138D5B</color>
+    <color name="profile_icon_tint">#FFFFFF</color>
+    <color name="status_card_bg">#DCEFD9</color>
+    <color name="statistics_card_bg">#DCEFD9</color>
+    <color name="achievement_earned_bg">#DCEFD9</color>
+    <color name="achievement_notearned_bg">#EDEFF1</color>
+    <color name="achievement_icon_tint">#358B14</color>
+    <color name="achievement_icon_disabled_tint">#B0B0B0</color>
+    <color name="achievement_earned_label">#138D5B</color>
+    <color name="button_export_bg">#D8EDD9</color>
+    <color name="button_delete_bg">#FAC4C4</color>
+    <color name="button_delete_text">#AD1C1C</color>
+    <color name="nav_item_tint">#5B5E5E</color>
+    <color name="nav_background">#FAFAFC</color>
+
+    <color name="profile_button_edit_bg">#EBF5FB</color>
+    <color name="profile_button_edit_text">#19589F</color>
+    <color name="profile_spinner_bg">#DCEFD9</color>
+    <color name="profile_progress_tint">#2AAA52</color>
+    <color name="error_red">#d00000</color>
+</resources>

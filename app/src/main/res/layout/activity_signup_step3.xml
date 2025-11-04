@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:id="@+id/mainContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/titleSignupCrops"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Crop Details"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/raleway"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Instruction -->
+        <TextView
+            android:id="@+id/tvInstruction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="You can add up to 5 crops. Fill all fields for each crop."
+            android:textSize="13sp"
+            android:fontFamily="@font/raleway"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Container where crop_item.xml instances will be added -->
+        <LinearLayout
+            android:id="@+id/layoutCropContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <!-- Add crop -->
+        <Button
+            android:id="@+id/buttonAddCrop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Add Crop"
+            android:fontFamily="@font/raleway"
+            android:backgroundTint="@color/yellow"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Bottom actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/buttonBack"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="< Back"
+                android:backgroundTint="@color/blue"
+                android:textColor="@android:color/white"
+                android:fontFamily="@font/raleway"
+                android:padding="12dp"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/buttonFinishCreate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Finish"
+                android:backgroundTint="@color/button_background"
+                android:textColor="@android:color/white"
+                android:fontFamily="@font/raleway"
+                android:padding="12dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

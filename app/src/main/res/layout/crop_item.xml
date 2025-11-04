@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cropCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp"
+    android:layout_marginBottom="12dp"
+    android:background="@android:color/transparent">
+
+    <!-- header with remove -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvCropHeader"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Crop"
+            android:textStyle="bold"
+            android:fontFamily="@font/raleway" />
+
+        <Button
+            android:id="@+id/btnRemoveCrop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remove"
+            android:textSize="12sp"
+            android:padding="6dp"
+            android:fontFamily="@font/raleway" />
+    </LinearLayout>
+
+    <!-- Crop name spinner -->
+    <Spinner
+        android:id="@+id/spinnerCropName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <!-- If user selects Others this appears -->
+    <EditText
+        android:id="@+id/editTextCropNameOther"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter crop name"
+        android:visibility="gone"
+        android:padding="10dp"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/raleway" />
+
+    <!-- Area (in acres) -->
+    <EditText
+        android:id="@+id/editTextCropArea"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Field area (in acres)"
+        android:inputType="numberDecimal"
+        android:padding="10dp"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/raleway" />
+
+    <!-- Field location -->
+    <EditText
+        android:id="@+id/editTextFieldLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Field location (GPS / description)"
+        android:padding="10dp"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/raleway" />
+
+    <!-- Harvest period in months -->
+    <EditText
+        android:id="@+id/editTextHarvestMonths"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Harvest period (months)"
+        android:inputType="number"
+        android:padding="10dp"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/raleway" />
+
+    <!-- Start month (clickable) and End month (calculated) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/textStartMonth"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="Start Month"
+            android:background="@drawable/field_background"
+            android:fontFamily="@font/raleway"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/textEndMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="End: -"
+            android:layout_marginStart="12dp"
+            android:fontFamily="@font/raleway" />
+    </LinearLayout>
+</LinearLayout>

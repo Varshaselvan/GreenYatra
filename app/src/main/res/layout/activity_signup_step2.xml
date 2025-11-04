@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:id="@+id/mainContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/signupStep2Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign Up"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/raleway"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Personal Info -->
+        <TextView
+            android:id="@+id/labelPersonalInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. Personal Information"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/raleway"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/editTextAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Age"
+            android:inputType="number"
+            android:fontFamily="@font/raleway"
+            android:padding="12dp"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/editTextFatherName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Father's Name"
+            android:inputType="textPersonName"
+            android:fontFamily="@font/raleway"
+            android:padding="12dp"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="State"
+            android:textSize="14sp"
+            android:fontFamily="@font/raleway"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Country"
+            android:textSize="14sp"
+            android:fontFamily="@font/raleway"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerCountry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/editTextAdditionalMobile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Additional Mobile (Optional)"
+            android:inputType="phone"
+            android:maxLength="10"
+            android:fontFamily="@font/raleway"
+            android:padding="12dp"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Address -->
+        <TextView
+            android:id="@+id/labelAddress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. Address"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/raleway"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/editTextHouseAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="House / Street Address"
+            android:inputType="textPostalAddress"
+            android:fontFamily="@font/raleway"
+            android:minLines="2"
+            android:maxLines="4"
+            android:gravity="top|start"
+            android:padding="12dp"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/editTextVillage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Village / Town"
+            android:inputType="textPersonName"
+            android:fontFamily="@font/raleway"
+            android:padding="12dp"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/editTextPincode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pincode"
+            android:inputType="number"
+            android:maxLength="6"
+            android:fontFamily="@font/raleway"
+            android:padding="12dp"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/buttonBack"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="< Back"
+                android:backgroundTint="@color/blue"
+                android:textColor="@android:color/white"
+                android:fontFamily="@font/raleway"
+                android:padding="12dp"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/buttonNext"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Next >"
+                android:backgroundTint="@color/button_background"
+                android:textColor="@android:color/white"
+                android:fontFamily="@font/raleway"
+                android:padding="12dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

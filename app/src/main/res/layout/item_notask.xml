@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutAllTasks"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/task_empty_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingTop="36dp"
+    android:paddingBottom="36dp"
+    android:paddingStart="10dp"
+    android:paddingEnd="10dp"
+    android:layout_marginBottom="18dp"
+    android:layout_marginTop="5dp"
+    android:elevation="1dp"
+    android:clipToPadding="false"
+    android:clipChildren="false">
+
+    <ImageView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_no_tasks"
+        app:tint="@color/gray"
+        android:layout_gravity="center"/>
+
+    <TextView
+        android:id="@+id/textNoTasks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/raleway"
+        android:paddingTop="10dp"
+        android:text="No tasks found"
+        android:textColor="@color/black"
+        android:textSize="15sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tap the '+' above to add your first task"
+        android:textColor="@color/task_text_blue"
+        android:fontFamily="@font/raleway"
+        android:paddingTop="6dp"
+        android:textSize="14sp" />
+
+</LinearLayout>

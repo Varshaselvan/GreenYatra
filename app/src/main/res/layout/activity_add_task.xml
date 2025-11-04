@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/add_task_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@color/white">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create New Task"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/blue_title"
+            android:fontFamily="@font/raleway"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Task Title (Mandatory) -->
+        <EditText
+            android:id="@+id/editTextTaskTitle"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Task Title *"
+            android:padding="12dp"
+            android:backgroundTint="@color/blue_hint"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:fontFamily="@font/raleway"
+            android:inputType="textCapSentences"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Task Description (Optional) -->
+        <EditText
+            android:id="@+id/editTextTaskDescription"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:hint="Task Description (optional)"
+            android:padding="12dp"
+            android:backgroundTint="@color/blue_hint"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:fontFamily="@font/raleway"
+            android:gravity="top|start"
+            android:inputType="textCapSentences|textMultiLine"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Category Spinner -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:fontFamily="@font/raleway"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/blue_title"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="@color/blue_hint"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Location Input -->
+        <EditText
+            android:id="@+id/editTextLocation"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Location"
+            android:padding="12dp"
+            android:backgroundTint="@color/blue_hint"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:fontFamily="@font/raleway"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Priority Spinner -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Priority"
+            android:fontFamily="@font/raleway"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/blue_title"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerPriority"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="@color/blue_hint"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Crop Type Input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crop Type"
+            android:fontFamily="@font/raleway"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/blue_title"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/editTextCropType"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Crop Type"
+            android:padding="12dp"
+            android:backgroundTint="@color/blue_hint"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:fontFamily="@font/raleway"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Due Date Picker Field -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Due Date"
+            android:fontFamily="@font/raleway"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/blue_title"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textDueDate"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:padding="12dp"
+            android:gravity="center_vertical"
+            android:text="Select due date"
+            android:textColor="@color/black"
+            android:fontFamily="@font/raleway"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <Button
+                android:id="@+id/buttonCreate"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginEnd="16dp"
+                android:backgroundTint="@color/button_primary"
+                android:fontFamily="@font/raleway"
+                android:paddingLeft="24dp"
+                android:paddingRight="24dp"
+                android:text="Create"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/buttonCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="Cancel"
+                android:textAllCaps="false"
+                android:backgroundTint="@color/button_secondary"
+                android:textColor="@color/black"
+                android:fontFamily="@font/raleway"
+                android:paddingLeft="24dp"
+                android:paddingRight="24dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

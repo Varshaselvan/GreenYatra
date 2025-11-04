@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollViewSoil"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/soilAnalysisContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Soil Health Analysis"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/raleway"
+            android:textColor="@color/blue_title"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="18dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="12dp">
+            <Button
+                android:id="@+id/buttonImageMode"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Image Analysis"
+                android:backgroundTint="@color/button_background"
+                android:textColor="@android:color/white"
+                android:fontFamily="@font/raleway"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/buttonManualMode"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Manual Analysis"
+                android:backgroundTint="@color/ice_mint_green"
+                android:textColor="@color/green"
+                android:fontFamily="@font/raleway"
+                android:textAllCaps="false"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/editTextTestLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Name/Location of Test (Required)"
+            android:fontFamily="@font/raleway"
+            android:padding="12dp"
+            android:backgroundTint="@color/blue_hint"
+            android:textColor="@color/black"
+            android:layout_marginBottom="14dp" />
+
+        <!-- ========== IMAGE ANALYSIS PANEL ========== -->
+        <LinearLayout
+            android:id="@+id/panelImageAnalysis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/blue_hint"
+            android:visibility="visible"
+            android:padding="16dp"
+            android:layout_marginBottom="10dp">
+
+            <!-- ImageView and buttons -->
+            <ImageView
+                android:id="@+id/imageSoil"
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_add_a_photo"
+                android:scaleType="centerCrop"
+                android:background="@drawable/btn_small_border_rounded"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/buttonTakeSoilPhoto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Take Photo"
+                    android:backgroundTint="@color/button_background"
+                    android:textColor="@android:color/white"
+                    android:fontFamily="@font/raleway"
+                    android:layout_marginEnd="10dp"/>
+                <Button
+                    android:id="@+id/buttonUploadSoil"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Upload"
+                    android:backgroundTint="@color/button_background"
+                    android:textColor="@android:color/white"
+                    android:fontFamily="@font/raleway"/>
+            </LinearLayout>
+            <Button
+                android:id="@+id/buttonRetakeSoil"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Retake"
+                android:backgroundTint="@color/yellow"
+                android:textColor="@color/black"
+                android:fontFamily="@font/raleway"
+                android:layout_marginTop="10dp"
+                android:visibility="gone"/>
+            <!-- Photo tips -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tips for clear soil photos:\n• Show soil texture and color up close\n• Good natural light\n• Avoid water puddles or shadows"
+                android:textColor="@color/dark_orange"
+                android:fontFamily="@font/raleway"
+                android:layout_marginTop="8dp"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <!-- ========== MANUAL ANALYSIS PANEL ========== -->
+        <LinearLayout
+            android:id="@+id/panelManualAnalysis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/light_yellow"
+            android:visibility="gone"
+            android:padding="16dp"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Manual Soil Analysis"
+                android:textStyle="bold"
+                android:textColor="@color/green"
+                android:textSize="16sp"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="4dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fill details below for a manual diagnosis"
+                android:textColor="@color/gray"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="10dp"/>
+            <!-- Soil Type -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Soil Type"
+                android:textSize="14sp"
+                android:textColor="@color/green"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="2dp"/>
+            <Spinner
+                android:id="@+id/spinnerSoilType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/blue_hint"
+                android:layout_marginBottom="8dp"/>
+            <!-- Present Crop -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Present Crop"
+                android:textSize="14sp"
+                android:textColor="@color/green"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="2dp" />
+            <Spinner
+                android:id="@+id/spinnerPresentCrop"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/blue_hint"
+                android:layout_marginBottom="8dp"/>
+            <!-- Previous Crop -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Previous Crop"
+                android:textSize="14sp"
+                android:textColor="@color/green"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="2dp" />
+            <Spinner
+                android:id="@+id/spinnerPreviousCrop"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/blue_hint"
+                android:layout_marginBottom="8dp"/>
+            <!-- Irrigation Type -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Irrigation Type"
+                android:textSize="14sp"
+                android:textColor="@color/green"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="2dp"/>
+            <Spinner
+                android:id="@+id/spinnerIrrigationType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/blue_hint"
+                android:layout_marginBottom="8dp"/>
+            <!-- Manual analysis info/tips -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛈 Enter real, recent farming info for best diagnosis.\nMake sure you choose the correct crop and soil type for accurate results."
+                android:textColor="@color/dark_orange"
+                android:fontFamily="@font/raleway"
+                android:layout_marginTop="6dp"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <!-- ANALYZE SOIL BUTTON -->
+        <Button
+            android:id="@+id/buttonAnalyzeSoil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Analyze Soil"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/raleway"
+            android:backgroundTint="@color/button_background"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="20dp" />
+
+        <!-- AI SOIL ANALYSIS & EARLY BENEFITS SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/ice_mint_green"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AI Soil Detection"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/blue_title"
+                android:layout_marginBottom="2dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="- Detect texture, moisture, organic matter and more\n- Works with photo or text data"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/black"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/light_yellow"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="18dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Early Detection Benefits"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/dark_orange"
+                android:layout_marginBottom="4dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="- Prevent nutrient loss early\n- Improve yield through quick corrective steps\n- Save resources and increase profits"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/black"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <!-- LAST 3 SOIL ANALYSIS HISTORY -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Last 3 Soil Analyses"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:fontFamily="@font/raleway"
+            android:textColor="@color/blue_title"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/layoutRecentSoilAnalyses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+            <TextView
+                android:id="@+id/textNoSoilAnalyses"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No soil analyses yet"
+                android:textColor="@color/gray"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="2dp"/>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="85dp"
+                android:background="@android:color/white"/>
+
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:layout_gravity="bottom"
+        app:itemIconTint="@color/nav_item_tint"
+        app:itemTextColor="@color/nav_item_tint"
+        app:menu="@menu/bottom_nav_menu"
+        android:background="@color/nav_background"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

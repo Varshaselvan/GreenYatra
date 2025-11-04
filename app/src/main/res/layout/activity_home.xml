@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Scrollable main content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="8dp">
+
+            <!-- Top panel -->
+            <LinearLayout
+                android:id="@+id/top_panel"
+                android:layout_width="match_parent"
+                android:layout_height="130dp"
+                android:background="@color/green"
+                android:paddingStart="24dp"
+                android:paddingTop="22dp"
+                android:paddingEnd="24dp"
+                android:paddingBottom="18dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/text_location"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Loading location..."
+                        android:textColor="@android:color/white"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/raleway"
+                        android:layout_marginBottom="8dp"/>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="5dp"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:id="@+id/text_temperature"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="--°C"
+                            android:textColor="@android:color/white"
+                            android:textSize="17sp"
+                            android:layout_marginEnd="32dp"
+                            android:fontFamily="@font/raleway"/>
+
+                        <TextView
+                            android:id="@+id/text_humidity"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Humidity: --%"
+                            android:textColor="@android:color/white"
+                            android:textSize="16sp"
+                            android:layout_marginEnd="32dp"
+                            android:fontFamily="@font/raleway"/>
+
+                        <TextView
+                            android:id="@+id/text_rain"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Rain: --mm"
+                            android:textColor="@android:color/white"
+                            android:textSize="16sp"
+                            android:fontFamily="@font/raleway"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/language_button"
+                    android:layout_width="54dp"
+                    android:layout_height="54dp"
+                    android:text="हिं"
+                    android:textColor="@android:color/white"
+                    android:padding="12dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginStart="18dp"/>
+            </LinearLayout>
+
+            <!-- Quick Actions (single row, smaller buttons) -->
+            <LinearLayout
+                android:id="@+id/quick_actions_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:paddingTop="10dp"
+                android:paddingBottom="0dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:weightSum="4">
+
+                <Button
+                    android:id="@+id/btn_scan_disease"
+                    style="@style/SmallBorderedButton"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="80dp"
+                    android:text="🦠\nScan Disease"
+                    android:textAlignment="center"
+                    android:gravity="center"
+                    android:layout_marginEnd="13dp"
+                    android:fontFamily="@font/raleway"/>
+
+                <Button
+                    android:id="@+id/btn_test_soil"
+                    style="@style/SmallBorderedButton"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="80dp"
+                    android:text="🌱\nTest Soil"
+                    android:textAlignment="center"
+                    android:gravity="center"
+                    android:layout_marginEnd="13dp"
+                    android:fontFamily="@font/raleway"/>
+
+                <Button
+                    android:id="@+id/btn_market_prices"
+                    style="@style/SmallBorderedButton"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="80dp"
+                    android:text="🌾\nMarket Prices"
+                    android:textAlignment="center"
+                    android:gravity="center"
+                    android:layout_marginEnd="13dp"
+                    android:fontFamily="@font/raleway"/>
+
+                <Button
+                    android:id="@+id/btn_add_task"
+                    style="@style/SmallBorderedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="80dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/raleway"
+                    android:gravity="center"
+                    android:text="📝\nAdd Task"
+                    android:textAlignment="center" />
+            </LinearLayout>
+
+            <!-- Today's Tasks -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="5dp"
+                android:paddingBottom="0dp"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp">
+
+                <LinearLayout
+                    android:layout_width="378dp"
+                    android:layout_height="138dp"
+                    android:layout_margin="10dp"
+                    android:background="@color/baby_olive"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/raleway"
+                        android:text="Today's Tasks"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:id="@+id/tasks_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp">
+
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/view_all_tasks"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/button_background"
+                        android:fontFamily="@font/raleway"
+                        android:text="View All Tasks"
+                        android:textColor="@android:color/white" />
+                </LinearLayout>
+            </LinearLayout>
+
+
+            <!-- Farming Modules, Market Prices, Alert - unchanged from previous;
+                 ensure android:fontFamily="@font/raleway" added as needed -->
+
+            <!-- Farming Modules container -->
+
+            <!-- Market Prices Section -->
+            <LinearLayout
+                android:id="@+id/farming_modules_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:weightSum="2">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/raleway"
+                    android:text="Smart Farming Modules"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/farming_modules_row1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:orientation="horizontal"
+                    android:weightSum="2">
+
+                    <Button
+                        android:id="@+id/card_disease_detection"
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:layout_weight="1"
+                        android:backgroundTint="#FFEAEA"
+                        android:fontFamily="@font/raleway"
+                        android:gravity="center"
+                        android:text="🦠\nDisease Detection"
+                        android:textAlignment="center"
+                        android:textColor="#E13C41" />
+
+                    <Button
+                        android:id="@+id/card_soil_health"
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:backgroundTint="#FAFAD2"
+                        android:fontFamily="@font/raleway"
+                        android:gravity="center"
+                        android:text="🌱\nSoil Health"
+                        android:textAlignment="center"
+                        android:textColor="#8B8000" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/farming_modules_row2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2">
+
+                    <Button
+                        android:id="@+id/card_market_price"
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:layout_weight="1"
+                        android:backgroundTint="#EBFFF8"
+                        android:fontFamily="@font/raleway"
+                        android:gravity="center"
+                        android:text="🌾\nMarket Prices"
+                        android:textAlignment="center"
+                        android:textColor="#316E42" />
+
+                    <Button
+                        android:id="@+id/card_govt_schemes"
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:backgroundTint="#F2F2FF"
+                        android:fontFamily="@font/raleway"
+                        android:gravity="center"
+                        android:text="🏛️\nGovt. Schemes"
+                        android:textAlignment="center"
+                        android:textColor="#2E3880" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="1dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="138dp"
+                    android:layout_margin="15dp"
+                    android:background="@color/ice_mint_green"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/raleway"
+                        android:text="Market Prices"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:id="@+id/market_prices_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp" />
+
+                    <Button
+                        android:id="@+id/view_all_market_prices"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/button_background"
+                        android:fontFamily="@font/raleway"
+                        android:text="View All Market Prices"
+                        android:textColor="@android:color/white" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Alert section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/light_orange"
+                android:padding="16dp"
+                android:orientation="vertical"
+                android:layout_margin="15dp">
+
+                <TextView
+                    android:text="Alert ‼"
+                    android:id="@+id/alert_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="@color/dark_orange"
+                    android:fontFamily="@font/raleway" />
+
+                <TextView
+                    android:id="@+id/alert_description"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="6dp"
+                    android:textColor="@color/dark_orange"
+                    android:fontFamily="@font/raleway" />
+
+                <Button
+                    android:id="@+id/alert_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="@color/button_background"
+                    android:text="View Prevention Methods"
+                    android:textColor="@android:color/white"
+                    android:fontFamily="@font/raleway" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation bar fixed at bottom -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?android:attr/windowBackground"
+        app:menu="@menu/bottom_nav_menu" />
+
+</LinearLayout>

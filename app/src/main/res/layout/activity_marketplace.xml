@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollViewMarket"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Market Prices"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/raleway"
+            android:textColor="@color/blue_title"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- District/Location input -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Your District"
+            android:textSize="15sp"
+            android:textColor="@color/green"
+            android:fontFamily="@font/raleway"
+            android:layout_marginBottom="4dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerDistrict"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/blue_hint"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Date info -->
+        <TextView
+            android:id="@+id/textDateInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Showing prices for: Today"
+            android:textSize="13sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/raleway"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Market Price Items List -->
+        <LinearLayout
+            android:id="@+id/layoutMarketPrices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/ice_mint_green"
+            android:padding="10dp"
+            android:layout_marginBottom="16dp">
+            <!-- Each crop price card is added here programmatically -->
+            <TextView
+                android:id="@+id/textNoMarkets"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No market data yet"
+                android:textColor="@color/black"
+                android:fontFamily="@font/raleway"
+                android:gravity="center"
+                android:layout_margin="12dp"/>
+        </LinearLayout>
+
+        <!-- Price Summary (optional, can be updated via code) -->
+        <LinearLayout
+            android:id="@+id/layoutSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@color/light_yellow"
+            android:padding="12dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:id="@+id/textPriceIncreased"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="↑ 0 Price Increases"
+                android:textColor="@color/green"
+                android:fontFamily="@font/raleway"
+                android:textStyle="bold"
+                android:textSize="15sp"/>
+
+            <TextView
+                android:id="@+id/textPriceDecreased"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="↓ 0 Price Decreases"
+                android:textColor="@color/dark_orange"
+                android:fontFamily="@font/raleway"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:gravity="end"/>
+        </LinearLayout>
+
+        <!-- Price Alerts and Insights (static for now) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/ice_mint_green"
+            android:orientation="vertical"
+            android:padding="10dp"
+            android:layout_marginBottom="18dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Market Insights"
+                android:textSize="16sp"
+                android:textColor="@color/blue_title"
+                android:textStyle="bold"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="6dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="- Vegetable prices rise during monsoon season\n- Festival demand surges expected\n- Cold storage advised for perishables"
+                android:textColor="@color/black"
+                android:fontFamily="@font/raleway"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <!-- Recent Market Price Searches (history) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recent Price Checks"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:fontFamily="@font/raleway"
+            android:textColor="@color/blue_title"
+            android:layout_marginBottom="8dp"/>
+        <LinearLayout
+            android:id="@+id/layoutRecentPriceChecks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+            <TextView
+                android:id="@+id/textNoRecentChecks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No recent market checks"
+                android:textColor="@color/black"
+                android:fontFamily="@font/raleway"
+                android:layout_marginBottom="2dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:layout_gravity="bottom"
+        app:itemIconTint="@color/nav_item_tint"
+        app:itemTextColor="@color/nav_item_tint"
+        app:menu="@menu/bottom_nav_menu"
+        android:background="@color/nav_background"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

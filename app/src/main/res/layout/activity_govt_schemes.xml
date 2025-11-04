@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/scheme_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/light_yellow"
+        android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center_vertical"
+        android:background="@color/scheme_bg"
+        android:elevation="1dp">
+
+        <TextView
+            android:id="@+id/Title"
+            android:layout_width="235dp"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="2dp"
+            android:layout_weight="1"
+            android:fontFamily="@font/raleway"
+            android:text="GOVERNMENT SCHEMES                        🏛️"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+        <!-- Search bar with dropdown -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center_vertical"
+            android:background="@color/scheme_bg"
+            android:elevation="1dp">
+
+            <TextView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_marginEnd="12dp"
+                android:text="🔍"
+                app:tint="@color/scheme_hint" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Search Schemes"
+                android:textColor="@color/scheme_hint"
+                android:textSize="16sp"
+                android:fontFamily="@font/raleway"/>
+
+            <Spinner
+                android:id="@+id/spinnerSchemes"
+                android:layout_width="135dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/scheme_hint"
+                android:popupBackground="@color/scheme_bg"/>
+        </LinearLayout>
+
+        <!-- Schemes summary panel -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardElevation="2dp"
+            app:cardCornerRadius="18dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/quicklink_bg">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center">
+
+                <!-- Total -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:text="Total"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/raleway"  android:layout_height="match_parent" android:layout_width="wrap_content"/>
+                    <TextView
+                        android:id="@+id/textTotal"
+                        android:text="3"
+                        android:textColor="@color/dark_green"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/raleway"  android:layout_height="match_parent" android:layout_width="wrap_content"/>
+                </LinearLayout>
+                <!-- Central -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:text="Central"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/raleway"  android:layout_height="match_parent" android:layout_width="wrap_content"/>
+                    <TextView
+                        android:id="@+id/textCentral"
+                        android:text="2"
+                        android:textColor="@color/central_chip"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/raleway"  android:layout_height="match_parent" android:layout_width="wrap_content"/>
+                </LinearLayout>
+                <!-- State -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:text="State"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/raleway" android:layout_height="match_parent" android:layout_width="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/textState"
+                        android:text="1"
+                        android:textColor="@color/dark_orange"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/raleway" android:layout_height="match_parent" android:layout_width="wrap_content"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- List of eligible schemes (repeat CardView for each scheme) -->
+<!--        <androidx.cardview.widget.CardView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            app:cardElevation="2dp"-->
+<!--            app:cardCornerRadius="16dp"-->
+<!--            android:layout_marginBottom="18dp"-->
+<!--            android:backgroundTint="@color/scheme_card_bg">-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="vertical"-->
+<!--                android:padding="15dp"-->
+<!--                android:clipChildren="false"-->
+<!--                android:clipToPadding="false">-->
+
+<!--                &lt;!&ndash; Scheme title and tag row &ndash;&gt;-->
+<!--                <LinearLayout-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="horizontal">-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/textSchemeTitle"-->
+<!--                        android:layout_width="0dp"-->
+<!--                        android:layout_weight="1"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="PM-KISAN"-->
+<!--                    android:textSize="18sp"-->
+<!--                    android:textColor="@color/black"-->
+<!--                    android:textStyle="bold"-->
+<!--                    android:fontFamily="@font/raleway"-->
+<!--                    android:layout_marginBottom="2dp"/>-->
+
+<!--                    &lt;!&ndash; Central/State Chip &ndash;&gt;-->
+<!--                    <TextView-->
+<!--                        android:id="@+id/chipCentral"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="Central"-->
+<!--                        android:background="@drawable/chip_central"-->
+<!--                        android:paddingHorizontal="13dp"-->
+<!--                        android:paddingVertical="3dp"-->
+<!--                        android:textColor="@color/central_chip_text"-->
+<!--                        android:textSize="12sp"-->
+<!--                        android:textStyle="bold"-->
+<!--                        android:fontFamily="@font/raleway"-->
+<!--                        android:layout_gravity="center_vertical"-->
+<!--                        android:layout_marginStart="8dp"/>-->
+<!--                </LinearLayout>-->
+
+<!--                &lt;!&ndash; Scheme Details (describe/benefits/etc.) &ndash;&gt;-->
+<!--                <TextView-->
+<!--                    android:id="@+id/textSchemeDetails"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="Direct benefit transfer to landholding farmer families."-->
+<!--                    android:textSize="15sp"-->
+<!--                    android:textColor="@color/black"-->
+<!--                    android:fontFamily="@font/raleway"-->
+<!--                    android:layout_marginBottom="10dp"-->
+<!--                    android:layout_marginTop="5dp" />-->
+
+<!--                &lt;!&ndash; Minor info like amount, eligibility, etc. &ndash;&gt;-->
+<!--                <TextView-->
+<!--                    android:id="@+id/textSchemeInfo"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="Rs. 6,000/year | All landholding farmers"-->
+<!--                    android:textSize="14sp"-->
+<!--                    android:textColor="@color/gray_dark"-->
+<!--                    android:fontFamily="@font/raleway"-->
+<!--                    android:layout_marginBottom="10dp" />-->
+
+<!--                &lt;!&ndash; Action Buttons &ndash;&gt;-->
+<!--                <LinearLayout-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="horizontal"-->
+<!--                    android:gravity="center">-->
+
+<!--                    <Button-->
+<!--                        android:id="@+id/buttonApplyNow"-->
+<!--                        android:layout_width="0dp"-->
+<!--                        android:layout_weight="1"-->
+<!--                        android:layout_height="42dp"-->
+<!--                        android:text="Apply Now"-->
+<!--                        android:textColor="@color/white"-->
+<!--                        android:fontFamily="@font/raleway"-->
+<!--                        android:textStyle="bold"-->
+<!--                        android:backgroundTint="@color/button_primary"-->
+<!--                        android:layout_marginEnd="12dp"/>-->
+
+<!--                    <Button-->
+<!--                        android:id="@+id/buttonMoreDetails"-->
+<!--                        android:layout_width="0dp"-->
+<!--                        android:layout_weight="1"-->
+<!--                        android:layout_height="42dp"-->
+<!--                        android:text="More Details"-->
+<!--                        android:textColor="@color/black"-->
+<!--                        android:fontFamily="@font/raleway"-->
+<!--                        android:backgroundTint="@color/button_secondary"-->
+<!--                        android:textStyle="bold"/>-->
+<!--                </LinearLayout>-->
+<!--            </LinearLayout>-->
+<!--        </androidx.cardview.widget.CardView>-->
+
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardElevation="2dp"
+            app:cardCornerRadius="18dp"
+            android:layout_marginBottom="18dp"
+            android:backgroundTint="@color/scheme_card_bg">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="15dp"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <!-- Top: Title and Scheme Type Chip -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/textSchemeTitle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Maharashtra Krishi Samadhan Yojana"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/raleway"/>
+
+                    <TextView
+                        android:id="@+id/chipCentral"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="State"
+                        android:background="@drawable/chip_state"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="4dp"
+                        android:textColor="@color/central_chip_text"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/raleway"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginStart="10dp"/>
+                </LinearLayout>
+
+                <!-- Subtitle summary/desc -->
+                <TextView
+                    android:id="@+id/textSchemeSummary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="State scheme for crop insurance and farmer welfare"
+                    android:textSize="15sp"
+                    android:textColor="@color/gray_dark"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginTop="3dp"
+                    android:fontFamily="@font/raleway" />
+
+                <!-- BENEFITS -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/scheme_benefit_bg"
+                    android:orientation="vertical"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_marginTop="2dp"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:elevation="1dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Benefits"
+                        android:textColor="@color/dark_green"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/raleway"
+                        android:layout_marginBottom="7dp"/>
+
+                    <!-- Each pair is a row. Use a horizontal LinearLayout for label-value. -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="2dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Coverage:"
+                            android:textColor="@color/black"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/raleway"
+                            android:layout_weight="1"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Crop loss compensation"
+                            android:textColor="@color/gray_dark"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/raleway"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="2dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Premium:"
+                            android:textColor="@color/black"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/raleway"
+                            android:layout_weight="1"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Subsidized premium rates"
+                            android:textColor="@color/gray_dark"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/raleway"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="4dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Scope:"
+                            android:textColor="@color/black"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/raleway"
+                            android:layout_weight="1"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="All major crops covered"
+                            android:textColor="@color/gray_dark"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/raleway"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- How to Apply Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/scheme_apply_bg"
+                    android:orientation="vertical"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:clipChildren="false"
+                    android:clipToPadding="false">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="How to Apply"
+                        android:textStyle="bold"
+                        android:textColor="@color/blue_primary"
+                        android:textSize="15sp"
+                        android:fontFamily="@font/raleway"
+                        android:layout_marginBottom="5dp"/>
+                    <!-- Online application -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Online: Maharashtra agriculture portal"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/raleway"
+                        android:layout_marginBottom="1dp"/>
+                    <!-- Timeline -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Timeline: Before sowing season"
+                        android:textColor="@color/gray_dark"
+                        android:textSize="13sp"
+                        android:fontFamily="@font/raleway"/>
+                </LinearLayout>
+
+                <!-- CONTACT INFORMATION SECTION -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/scheme_contact_bg"
+                    android:orientation="horizontal"
+                    android:padding="11dp"
+                    android:layout_marginBottom="14dp"
+                    android:gravity="center_vertical">
+
+                    <!-- PHONE ICON + NUMBER -->
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:src="@drawable/ic_call"
+                        app:tint="@color/dark_green"
+                        android:layout_marginEnd="7dp"
+                        android:contentDescription="Phone"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="022-22693071"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/raleway"
+                        android:layout_marginEnd="18dp"/>
+
+                    <!-- EMAIL ICON + EMAIL -->
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:src="@drawable/ic_mail"
+                        app:tint="@color/blue_primary"
+                        android:layout_marginEnd="7dp"
+                        android:contentDescription="Email"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="agri.maha@gov.in"
+                        android:textColor="@color/dark_green"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/raleway"/>
+                </LinearLayout>
+
+                <!-- Action Buttons (Apply Now & More Details) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <Button
+                        android:id="@+id/buttonApplyNow"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="44dp"
+                        android:text="Apply Now"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/raleway"
+                        android:backgroundTint="@color/button_primary"
+                        android:layout_marginEnd="10dp"/>
+
+                    <Button
+                        android:id="@+id/buttonMoreDetails"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="44dp"
+                        android:text="More Details"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/raleway"
+                        android:backgroundTint="@color/button_secondary"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Repeat above CardView for each eligible scheme, toggling name/chip/details/etc. -->
+
+        <!-- Quick Links Panel -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="0dp"
+            android:layout_marginBottom="0dp"
+            android:gravity="center_vertical"
+            android:background="@color/scheme_bg"
+            android:elevation="1dp">
+
+            <TextView
+                android:id="@+id/QuickFix"
+                android:layout_width="202dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="2dp"
+                android:layout_marginLeft="10dp"
+                android:layout_weight="2"
+                android:fontFamily="@font/raleway"
+                android:text="Quick Link"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="2dp"
+            android:backgroundTint="@color/quicklink_bg"
+            android:layout_marginBottom="10dp">
+
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="182dp"
+                android:alignmentMode="alignMargins"
+                android:columnCount="2"
+                android:padding="14dp"
+                android:rowCount="2">
+
+                <!-- DBT Portal -->
+
+                <!-- Apply Online -->
+
+                <Button
+                    android:id="@+id/buttonDBTPortal"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_row="0"
+                    android:layout_rowWeight="1"
+                    android:layout_column="0"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="7dp"
+                    android:backgroundTint="@color/light_orange"
+                    android:drawableStart="@drawable/ic_dbtonline"
+                    android:drawablePadding="8dp"
+                    android:fontFamily="@font/raleway"
+                    android:text="DBT Portal"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/buttonApplyOnline"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_rowWeight="1"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="7dp"
+                    android:backgroundTint="@color/light_green"
+                    android:drawableStart="@drawable/ic_online"
+                    android:drawablePadding="8dp"
+                    android:fontFamily="@font/raleway"
+                    android:text="Apply Online"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <!-- Help Line -->
+                <Button
+                    android:id="@+id/buttonHelpline"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_rowWeight="1"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="7dp"
+                    android:backgroundTint="@color/light_blue"
+                    android:drawableStart="@drawable/ic_call"
+                    android:drawablePadding="8dp"
+                    android:fontFamily="@font/raleway"
+                    android:text="Help Line"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <!-- FAQ -->
+                <Button
+                    android:id="@+id/buttonFAQ"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_rowWeight="1"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="7dp"
+                    android:backgroundTint="@color/grey_orange"
+                    android:drawableStart="@drawable/ic_faq"
+                    android:drawablePadding="8dp"
+                    android:fontFamily="@font/raleway"
+                    android:text="FAQ"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+            </GridLayout>
+        </androidx.cardview.widget.CardView>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:background="@color/light_yellow"/>
+
+    </LinearLayout>
+</ScrollView>
+
+    <!-- Fixed Bottom Navigation Bar at Bottom -->
+<com.google.android.material.bottomnavigation.BottomNavigationView
+android:id="@+id/bottomNav"
+android:layout_width="match_parent"
+android:layout_height="68dp"
+android:layout_gravity="bottom"
+android:background="@color/nav_background"
+app:itemIconTint="@color/nav_item_tint"
+app:itemTextColor="@color/nav_item_tint"
+app:menu="@menu/bottom_nav_menu" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>

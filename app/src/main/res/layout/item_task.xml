@@ -1,0 +1,89 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/task_card_background"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:clipToPadding="false"
+    android:clipChildren="false">
+
+    <!-- Priority color indicator -->
+    <View
+        android:id="@+id/priorityIndicator"
+        android:layout_width="5dp"
+        android:layout_height="40dp"
+        android:background="@color/task_priority_urgent"
+        android:layout_marginEnd="10dp"/>
+
+    <CheckBox
+        android:id="@+id/checkBoxTask"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:buttonTint="@color/blue_title"
+        android:layout_marginEnd="8dp"/>
+
+    <!-- Task details column -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textTaskName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fertilizer spraying at Section B"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:fontFamily="@font/raleway"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/textDueDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Due: Tomorrow"
+            android:textSize="13sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/raleway"
+            android:layout_marginTop="2dp"/>
+
+        <!-- Chips for Priority & Status -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+            <TextView
+                android:id="@+id/textPriorityChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Urgent"
+                android:textSize="12sp"
+                android:textColor="@color/white"
+                android:background="@drawable/chip_urgent"
+                android:fontFamily="@font/raleway"
+                android:paddingLeft="9dp"
+                android:paddingRight="9dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"
+                android:layout_marginEnd="5dp"/>
+            <TextView
+                android:id="@+id/textStatusChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pending"
+                android:textSize="12sp"
+                android:textColor="@color/black"
+                android:background="@drawable/chip_inprocess"
+                android:fontFamily="@font/raleway"
+                android:paddingLeft="9dp"
+                android:paddingRight="9dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

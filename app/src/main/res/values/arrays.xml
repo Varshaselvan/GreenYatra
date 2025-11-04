@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>
+            MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtNIfS
+            qHcPABqGZLnNvKeEiY9cOqN4Iq3yM1XaGldflyRI7ycEduJzA
+            EY959BHE6M7hL6kXPCcOfAIcsm1tdDrpep5uZGHeIeJpyqz9l
+            D0oL1Fibao7uH5ef7BJX4TD3NQ35U4GX/ZuGOhDJ+Q0okaTbZ
+            ovuHS9Y4Txg9N4DFSoeOOT2SHcUtHOLD5Q9+zvgl5fxPIOCrl
+            BdwIDAQAB
+        </item>
+    </array>
+
+    <string-array name="states">
+        <item>Andhra Pradesh</item>
+        <item>Arunachal Pradesh</item>
+        <item>Assam</item>
+        <item>Bihar</item>
+        <item>Chhattisgarh</item>
+        <item>Goa</item>
+        <item>Gujarat</item>
+        <item>Haryana</item>
+        <item>Himachal Pradesh</item>
+        <item>Jharkhand</item>
+        <item>Karnataka</item>
+        <item>Kerala</item>
+        <item>Madhya Pradesh</item>
+        <item>Maharashtra</item>
+        <item>Manipur</item>
+        <item>Meghalaya</item>
+        <item>Mizoram</item>
+        <item>Nagaland</item>
+        <item>Odisha</item>
+        <item>Punjab</item>
+        <item>Rajasthan</item>
+        <item>Sikkim</item>
+        <item>Tamil Nadu</item>
+        <item>Telangana</item>
+        <item>Tripura</item>
+        <item>Uttar Pradesh</item>
+        <item>Uttarakhand</item>
+        <item>West Bengal</item>
+        <!-- Add union territories or other states if needed -->
+    </string-array>
+
+    <string-array name="countries">
+        <item>India</item>
+        <item>Bangladesh</item>
+        <item>Nepal</item>
+        <item>Pakistan</item>
+        <item>Sri Lanka</item>
+        <item>Myanmar</item>
+        <!-- Add more countries as you wish -->
+    </string-array>
+</resources>
+
+

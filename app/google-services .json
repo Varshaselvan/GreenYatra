@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "666045915381",
+    "project_id": "greenyatra-e6cb0",
+    "storage_bucket": "greenyatra-e6cb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666045915381:android:a3c6d9ff534a0d77cca5bc",
+        "android_client_info": {
+          "package_name": "com.greenyatra.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGXdcHdLpWHTN-tPTXx2Gwmn4Me3bObFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
